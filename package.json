@@ -23,11 +23,11 @@
   },
   "dependencies": {
     "@nickgdev/porygon-metlib": "^1.2.3",
-    "axios": "^1.3.4",
+    "axios": "^1.13.2",
     "cors": "^2.8.5",
     "dotenv": "^16.0.3",
-    "esbuild": "0.17.14",
-    "express": "^4.18.2",
-    "openai": "^3.2.1"
+    "esbuild": "0.25.0",
+    "express": "^4.22.0",
+    "openai": "^6.9.1"
   }
 }
